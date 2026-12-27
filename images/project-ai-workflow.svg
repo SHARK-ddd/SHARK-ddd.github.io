@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <pattern id="g4" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#E8F0FA" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="#F8FBFF"/>
+  <rect width="800" height="450" fill="url(#g4)"/>
+  <g fill="none" stroke="#93C5FD" stroke-width="2">
+    <path d="M180 120L400 225L180 330M620 120L400 225L620 330M180 120h440M180 330h440"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#2563EB" stroke-width="2">
+    <rect x="128" y="94" width="104" height="52" rx="8"/>
+    <rect x="128" y="304" width="104" height="52" rx="8"/>
+    <rect x="568" y="94" width="104" height="52" rx="8"/>
+    <rect x="568" y="304" width="104" height="52" rx="8"/>
+  </g>
+  <g font-family="monospace" font-size="12" fill="#475569" text-anchor="middle">
+    <text x="180" y="126">INPUT</text>
+    <text x="180" y="336">FEEDBACK</text>
+    <text x="620" y="126">MODEL</text>
+    <text x="620" y="336">OUTPUT</text>
+  </g>
+  <circle cx="400" cy="225" r="66" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+  <circle cx="400" cy="225" r="52" fill="#EFF6FF"/>
+  <text x="400" y="234" text-anchor="middle" font-family="monospace" font-size="26" font-weight="bold" fill="#2563EB">AI</text>
+  <g fill="#38BDF8">
+    <circle cx="400" cy="159" r="6"/><circle cx="400" cy="291" r="6"/>
+    <circle cx="334" cy="225" r="6"/><circle cx="466" cy="225" r="6"/>
+  </g>
+  <text x="40" y="420" font-family="monospace" font-size="13" letter-spacing="3" fill="#94A3B8">PROJECT COVER / 04</text>
+</svg>

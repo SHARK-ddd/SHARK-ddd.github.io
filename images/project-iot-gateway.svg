@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <pattern id="g2" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#E8F0FA" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="#F8FBFF"/>
+  <rect width="800" height="450" fill="url(#g2)"/>
+  <g fill="none" stroke="#BFDBFE" stroke-width="2">
+    <circle cx="400" cy="225" r="150"/>
+    <circle cx="400" cy="225" r="105"/>
+    <circle cx="400" cy="225" r="60"/>
+  </g>
+  <g stroke="#2563EB" stroke-width="2" stroke-dasharray="5 7">
+    <circle cx="400" cy="225" r="128" fill="none"/>
+    <circle cx="400" cy="225" r="82" fill="none"/>
+  </g>
+  <circle cx="400" cy="225" r="42" fill="#2563EB"/>
+  <text x="400" y="232" text-anchor="middle" font-family="monospace" font-size="18" font-weight="bold" fill="#FFFFFF">IoT</text>
+  <g fill="#FFFFFF" stroke="#2563EB" stroke-width="2">
+    <circle cx="400" cy="75" r="12"/><circle cx="550" cy="225" r="12"/>
+    <circle cx="400" cy="375" r="12"/><circle cx="250" cy="225" r="12"/>
+  </g>
+  <g font-family="monospace" font-size="12" fill="#64748B">
+    <text x="424" y="80">DEVICE</text>
+    <text x="572" y="230">GATEWAY</text>
+    <text x="424" y="380">CLOUD</text>
+    <text x="180" y="230">SENSOR</text>
+  </g>
+  <text x="40" y="420" font-family="monospace" font-size="13" letter-spacing="3" fill="#94A3B8">PROJECT COVER / 02</text>
+</svg>

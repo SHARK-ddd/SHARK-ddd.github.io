@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="#F8FBFF"/>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <g fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round">
+    <path d="M120 110h180v90h120"/>
+    <path d="M120 340h180v-90h120"/>
+    <path d="M680 110H500v90"/>
+    <path d="M680 340H500v-90"/>
+  </g>
+  <g fill="#38BDF8">
+    <circle cx="120" cy="110" r="8"/><circle cx="120" cy="340" r="8"/>
+    <circle cx="680" cy="110" r="8"/><circle cx="680" cy="340" r="8"/>
+  </g>
+  <rect x="330" y="150" width="140" height="150" rx="16" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+  <rect x="352" y="172" width="96" height="106" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
+  <text x="400" y="226" text-anchor="middle" font-family="monospace" font-size="22" font-weight="bold" fill="#2563EB">EDGE</text>
+  <text x="400" y="252" text-anchor="middle" font-family="monospace" font-size="12" fill="#64748B">NODE</text>
+  <g stroke="#2563EB" stroke-width="4" stroke-linecap="round">
+    <path d="M350 150v-16M380 150v-16M420 150v-16M450 150v-16"/>
+    <path d="M350 300v16M380 300v16M420 300v16M450 300v16"/>
+  </g>
+  <text x="40" y="420" font-family="monospace" font-size="13" letter-spacing="3" fill="#94A3B8">PROJECT COVER / 01</text>
+</svg>

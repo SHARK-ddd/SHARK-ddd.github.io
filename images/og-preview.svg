@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0F172A"/>
+  <g stroke="#1E293B" stroke-width="1">
+    <path d="M0 90h1200M0 180h1200M0 270h1200M0 360h1200M0 450h1200M0 540h1200M120 0v630M240 0v630M360 0v630M480 0v630M600 0v630M720 0v630M840 0v630M960 0v630M1080 0v630"/>
+  </g>
+  <rect x="80" y="140" width="12" height="120" fill="#2563EB"/>
+  <text x="124" y="192" font-family="monospace" font-size="20" letter-spacing="5" fill="#38BDF8">PERSONAL PORTFOLIO</text>
+  <text x="120" y="270" font-family="sans-serif" font-size="68" font-weight="bold" fill="#FFFFFF">[姓名] · [目标岗位]</text>
+  <text x="124" y="330" font-family="sans-serif" font-size="26" fill="#94A3B8">嵌入式开发 / AIoT / 系统集成 / 技术交付</text>
+  <g fill="none" stroke="#2563EB" stroke-width="4">
+    <circle cx="950" cy="315" r="120"/>
+    <circle cx="950" cy="315" r="80" stroke="#38BDF8"/>
+  </g>
+  <circle cx="950" cy="315" r="44" fill="#2563EB"/>
+  <text x="950" y="326" text-anchor="middle" font-family="monospace" font-size="28" font-weight="bold" fill="#FFFFFF">P</text>
+</svg>
